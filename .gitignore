@@ -1,24 +1,25 @@
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
+env/
 
 # Python cache
 __pycache__/
 *.py[cod]
 
-# Test cache
-.pytest_cache/
+# Environment variables
+.env
+.env.*
 
-# Coverage
+# VS Code
+.vscode/
+
+# Test and coverage files
+.pytest_cache/
 .coverage
 htmlcov/
 
-# Environment variables
-.env
-
-# VS Code local settings
-.vscode/
-
-# Operating system files
-.DS_Store
-Thumbs.db
+# Build files
+build/
+dist/
+*.egg-info/
